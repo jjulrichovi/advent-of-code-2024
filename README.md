@@ -1,4 +1,4 @@
-# Advent of Code 2025
+# Advent of Code 2024
 
 Python solutions plus a small helper library.
 
@@ -20,22 +20,24 @@ new top-level package (list it in `pyproject.toml` under `packages`).
 | Path | Purpose |
 | --- | --- |
 | `aoclib/` | Generic helpers (`io`, `parsing`, `grid`) |
-| `days/` | One file per day; `day_template.py` is the template |
-| `inputs/` | `dayNN.small.txt` (example) and `dayNN.txt` (real input) |
-| `tests/` | Unit tests for `aoclib` only |
+| `241201.py` ... `241209.py` | Standalone solutions for days 1-9 |
+| `day410.py` ... `day425.py` | Standalone solutions for days 10-25 |
+| `inputs/` | Puzzle inputs named for each solution (`2412DD-*` or `day4DD.*`) |
 
 ## New day
 
-1. Copy `days/day_template.py` to `days/dayNN.py`.
-2. Copy `inputs/day_template.small.txt` and `inputs/day_template.txt` to
-   `inputs/dayNN.small.txt` and `inputs/dayNN.txt`, and paste the data in.
-3. Implement `part1` / `part2`.
+1. Create a standalone solution file in the repository root.
+   - Use `2412DD.py` for days 1-9.
+   - Use `day4DD.py` for days 10-25.
+2. Add the puzzle input files using the naming convention that matches the
+   solution file.
+3. Implement `part1` / `part2` when following the standalone script pattern.
 
-Running a day file processes the small input first, then the large one if it
-exists. Use the "Run current day" launch config (F5) or:
+Run a solution directly from the repository root:
 
 ```powershell
-python days\day05.py
+python 241205.py
+python day412.py
 ```
 
 ## Tests
